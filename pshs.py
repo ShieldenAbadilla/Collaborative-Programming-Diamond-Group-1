@@ -48,7 +48,7 @@ def to_percent(value):
     return mapping.get(value, 75)
 
 
-# ---------------- FA INPUT ----------------
+# --- FA INPUT ---
 print("\n-- FA SCORE INPUT --")
 fa_count = int(input("How many FA's do you have? "))
 fa_total = 0
@@ -61,7 +61,7 @@ for i in range(fa_count):
 fa_avg = fa_total / fa_count
 
 
-# ---------------- SA INPUT ----------------
+# --- SA INPUT ---
 print("\n-- SA SCORE INPUT --")
 sa_count = int(input("How many SA's do you have? "))
 sa_total = 0
@@ -74,11 +74,11 @@ for i in range(sa_count):
 sa_avg = sa_total / sa_count
 
 
-# ---------------- Q1 ----------------
+# --- Q1 ---
 q1 = (fa_avg * 0.4) + (sa_avg * 0.6)
 
 
-# ---------------- TENTATIVE GRADES ----------------
+# --- TENTATIVE GRADES ---
 print("\n-- TENTATIVE GRADES --")
 
 q2_in = to_percent(float(input("TQ2 (GWA or %): ")))
@@ -86,17 +86,17 @@ q3_in = to_percent(float(input("TQ3 (GWA or %): ")))
 q4_in = to_percent(float(input("TQ4 (GWA or %): ")))
 
 
-# ---------------- QUARTER COMPUTATION ----------------
+# --- QUARTER COMPUTATION ---
 q2 = (3 * q1 + 2 * q2_in) / 5
 q3 = (3 * q2 + 2 * q3_in) / 5
 q4 = (3 * q3 + 2 * q4_in) / 5
 
 
-# ---------------- FINAL CONVERSION ----------------
+# --- FINAL CONVERSION ---
 gwa, result = to_gwa(q4)
 
 
-# ---------------- OUTPUT ----------------
+# --- OUTPUT ---
 print("\nFINAL RESULTS")
 print("Final Quarter Grade:", format(q4, ".2f"))
 print("GWA:", format(gwa, ".2f"))
